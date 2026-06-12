@@ -1,0 +1,219 @@
+/* =========================================================
+   ESTILO GLOBAL
+   ========================================================= */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    margin: 0;
+    background: #eaf3ff; /* azul muito claro */
+    color: #2b5ea8; /* azul suave */
+    transition: background 0.3s ease;
+}
+
+/* Animações globais */
+@keyframes fadeDown {
+    from { opacity: 0; transform: translateY(-20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* =========================================================
+   CABEÇALHO
+   ========================================================= */
+header {
+    background: linear-gradient(135deg, #6ecbff, #4a90e2);
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    animation: fadeDown 0.8s ease;
+}
+
+/* =========================================================
+   MENU (NAV)
+   ========================================================= */
+nav {
+    background: #ffffff;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(74,144,226,0.25); /* sombra azul */
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+nav a {
+    color: #0078d4;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+nav a:hover {
+    color: #005a9e;
+    transform: scale(1.1);
+}
+
+/* =========================================================
+   LAYOUT EM COLUNAS (PÁGINA INICIAL)
+   ========================================================= */
+section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    padding: 30px;
+}
+
+article {
+    background: #ffffff;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(74,144,226,0.25); /* sombra azul */
+    animation: fadeUp 0.8s ease;
+    color: #2b5ea8;
+}
+
+/* =========================================================
+   PÁGINA SOBRE — cores modernas
+   ========================================================= */
+.sobre-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.sobre-bloco {
+    background: linear-gradient(135deg, #ffffff, #f3e8ff); /* lilás suave */
+    padding: 30px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(180,123,255,0.25); /* sombra lilás */
+    border-left: 5px solid #b47bff;
+    animation: fadeUp 0.8s ease;
+}
+
+.sobre-bloco h2 {
+    color: #7a42e8;
+    margin-bottom: 12px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+.sobre-bloco p {
+    line-height: 1.7;
+    font-size: 17px;
+    color: #6a4bd9; /* lilás escuro suave */
+}
+
+/* =========================================================
+   PÁGINA CONTACTO — cores modernas
+   ========================================================= */
+.contacto-container {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+.contacto-card {
+    background: linear-gradient(135deg, #ffffff, #dff7ff); /* azul turquesa suave */
+    padding: 35px;
+    border-radius: 14px;
+    box-shadow: 0 6px 18px rgba(74,199,226,0.25); /* sombra turquesa */
+    border-left: 5px solid #4ac7e2;
+    animation: fadeUp 0.8s ease;
+}
+
+.contacto-card h2 {
+    color: #0099c8;
+    margin-bottom: 25px;
+    font-size: 28px;
+    font-weight: 700;
+}
+
+/* Formulário moderno */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+form label {
+    font-weight: bold;
+    color: #0078d4; /* azul moderno */
+}
+
+form input, form textarea {
+    border-radius: 10px;
+    border: 1px solid #7ecbff;
+    padding: 14px;
+    font-size: 16px;
+    background: #f7fbff;
+    color: #2b5ea8;
+    transition: 0.3s ease;
+}
+
+form input:focus, form textarea:focus {
+    border-color: #4a90e2;
+    box-shadow: 0 0 8px rgba(74,144,226,0.4);
+    background: #ffffff;
+}
+
+form input[type="submit"] {
+    background: linear-gradient(135deg, #4ac7e2, #0099c8);
+    color: white;
+    border: none;
+    padding: 15px;
+    cursor: pointer;
+    font-size: 18px;
+    border-radius: 10px;
+    transition: 0.3s ease;
+}
+
+form input[type="submit"]:hover {
+    background: linear-gradient(135deg, #32b3cf, #007fa7);
+    transform: scale(1.04);
+}
+
+/* =========================================================
+   RODAPÉ — colorido e moderno
+   ========================================================= */
+footer {
+    background: linear-gradient(135deg, #6ecbff, #4a90e2);
+    color: white;
+    text-align: center;
+    padding: 25px 10px;
+    margin-top: 40px;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    animation: fadeUp 0.8s ease;
+}
+
+footer p {
+    margin: 0;
+    opacity: 0;
+    animation: fadeInFooter 1s ease forwards;
+}
+
+@keyframes fadeInFooter {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+/* =========================================================
+   RESPONSIVIDADE
+   ========================================================= */
+@media (max-width: 800px) {
+    section {
+        grid-template-columns: 1fr;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 10px;
+    }
+}
